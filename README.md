@@ -14,13 +14,13 @@
 
 <div align="center">
 
- 🔭 I’m currently studying at **Ilocos Sur Polythenic State College**
+ 🔭 I’m currently at instuctor at **Ilocos Sur Polythenic State College**
  
  🌱 I’m currently learning **Application Development**
  
  📫 How to reach me: [luckyhaduca16@gmail.com](mailto:luckyhaduca16@gmail.com)
  
- ⚡ Fun fact: I love Cats
+ ⚡ Fun fact: All seven other planets in our solar system could fit side-by-side in the space between Earth and the Moon
 
 <a href="https://haducalucky.github.io/Portfolio-HaducaLucky/" target="_blank">
      <img src="https://img.shields.io/badge/Portfolio-FF0000?style=for-the-badge&logo=todoist&logoColor=000000" />
